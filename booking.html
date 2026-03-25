@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fade Nation | Book Appointment</title>
+  <meta
+    name="description"
+    content="Book your Fade Nation appointment with calendar date and time slot selection."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Teko:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="booking-page">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="./index.html#home">
+        <img
+          src="./assets/Fade_nation_logo.png"
+          alt="Fade Nation logo"
+        />
+      </a>
+      <nav>
+        <a href="./index.html#services">Services</a>
+        <a href="./index.html#about">About</a>
+        <a href="./index.html#gallery">Gallery</a>
+        <a href="./index.html#reviews">Reviews</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="booking-main">
+    <section class="section booking-section">
+      <div class="container booking-layout">
+        <div class="booking-panel" id="bookingWizard">
+          <h1>Book Your Appointment</h1>
+          <p class="booking-intro">
+            Pick your services, barber, as well as the date and time to make your appointment.
+          </p>
+
+          <ol class="booking-steps" aria-label="Booking progress">
+            <li class="step-item active" data-step-label="services">
+              <span class="step-subtitle">Choose your</span>
+              <span class="step-title">1. Services</span>
+            </li>
+            <li class="step-item" data-step-label="barber">
+              <span class="step-subtitle">Choose your</span>
+              <span class="step-title">2. Barber</span>
+            </li>
+            <li class="step-item" data-step-label="schedule">
+              <span class="step-subtitle">Choose your</span>
+              <span class="step-title">3. Date & Time</span>
+            </li>
+            <li class="step-item single-line" data-step-label="confirm">
+              <span class="step-title">4. Confirm</span>
+            </li>
+          </ol>
+
+          <div class="step-panel active" data-step="1">
+            <div class="step-header">
+              <h2>Select up to 4 services</h2>
+              <p id="servicesCount" class="step-meta">0 services selected</p>
+            </div>
+            <div id="bookingServices" class="booking-services-grid">
+              <button class="booking-service-btn" type="button" data-service="Signature Fade" data-price="40" data-duration="45 min">
+                <span class="service-title">Signature Fade</span>
+                <span class="service-meta">45 min - $40</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Haircut + Beard" data-price="60" data-duration="60 min">
+                <span class="service-title">Haircut + Beard</span>
+                <span class="service-meta">60 min - $60</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Hot Towel Shave" data-price="35" data-duration="40 min">
+                <span class="service-title">Hot Towel Shave</span>
+                <span class="service-meta">40 min - $35</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Kids Fade" data-price="30" data-duration="35 min">
+                <span class="service-title">Kids Fade</span>
+                <span class="service-meta">35 min - $30</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Executive Cut" data-price="45" data-duration="50 min">
+                <span class="service-title">Executive Cut</span>
+                <span class="service-meta">50 min - $45</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Skin Fade + Enhancement" data-price="50" data-duration="55 min">
+                <span class="service-title">Skin Fade + Enhancement</span>
+                <span class="service-meta">55 min - $50</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Beard Sculpt + Lineup" data-price="28" data-duration="30 min">
+                <span class="service-title">Beard Sculpt + Lineup</span>
+                <span class="service-meta">30 min - $28</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Lineup Only" data-price="20" data-duration="20 min">
+                <span class="service-title">Lineup Only</span>
+                <span class="service-meta">20 min - $20</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Head Shave" data-price="32" data-duration="35 min">
+                <span class="service-title">Head Shave</span>
+                <span class="service-meta">35 min - $32</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Father + Son Combo" data-price="65" data-duration="60 min">
+                <span class="service-title">Father + Son Combo</span>
+                <span class="service-meta">60 min - $65</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="Full Grooming Package" data-price="85" data-duration="90 min">
+                <span class="service-title">Full Grooming Package</span>
+                <span class="service-meta">90 min - $85</span>
+              </button>
+              <button class="booking-service-btn" type="button" data-service="VIP" data-price="120" data-duration="120 min">
+                <span class="service-title">VIP</span>
+                <span class="service-meta">120 min - $120</span>
+              </button>
+            </div>
+            <p id="servicesHint" class="step-hint" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="step-panel" data-step="2">
+            <div class="step-header">
+              <h2>Choose your barber</h2>
+              <p class="step-meta">Pick a pro or keep it flexible.</p>
+            </div>
+            <div id="barberOptions" class="barber-grid">
+              <button class="barber-btn" type="button" data-barber="No Preference">
+                <span class="service-title">No Preference</span>
+                <span class="service-meta">First available specialist</span>
+              </button>
+              <button class="barber-btn" type="button" data-barber="Marcus">
+                <span class="service-title">Marcus</span>
+                <span class="service-meta">Precision fades and tapers</span>
+              </button>
+              <button class="barber-btn" type="button" data-barber="Devin">
+                <span class="service-title">Devin</span>
+                <span class="service-meta">Beard and hot towel specialist</span>
+              </button>
+              <button class="barber-btn" type="button" data-barber="Jaylen">
+                <span class="service-title">Jaylen</span>
+                <span class="service-meta">Creative cuts and modern styles</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="step-panel" data-step="3">
+            <div class="step-header">
+              <h2>Select date and time</h2>
+              <p class="step-meta">Slots are shown from shop hours.</p>
+            </div>
+            <div class="field">
+              <label>Appointment Date</label>
+              <input id="appointmentDate" name="appointmentDate" type="hidden" required />
+              <div class="calendar-shell" aria-label="Appointment date picker">
+                <div class="calendar-header">
+                  <p id="calendarMonthLabel" class="calendar-month">Month Year</p>
+                  <div class="calendar-nav">
+                    <button id="calendarPrevBtn" class="calendar-nav-btn" type="button" aria-label="Previous month">
+                      &#8249;
+                    </button>
+                    <button id="calendarNextBtn" class="calendar-nav-btn" type="button" aria-label="Next month">
+                      &#8250;
+                    </button>
+                  </div>
+                </div>
+                <div class="calendar-weekdays">
+                  <span>Sun</span>
+                  <span>Mon</span>
+                  <span>Tue</span>
+                  <span>Wed</span>
+                  <span>Thu</span>
+                  <span>Fri</span>
+                  <span>Sat</span>
+                </div>
+                <div id="calendarDays" class="calendar-days"></div>
+              </div>
+            </div>
+            <div class="field">
+              <label>Available Time Slots</label>
+              <div id="timeSlots" class="time-slots" aria-live="polite"></div>
+            </div>
+            <p id="timeSlotHint" class="step-hint"></p>
+          </div>
+
+          <form id="bookingForm" class="step-panel booking-form" data-step="4">
+            <div class="step-header">
+              <h2>Confirm your booking</h2>
+            </div>
+
+            <div id="bookingSummary" class="booking-summary"></div>
+
+            <div class="field">
+              <label for="clientName">Name</label>
+              <input id="clientName" name="clientName" type="text" placeholder="Enter name" required />
+            </div>
+
+            <div class="field">
+              <label for="clientPhone">Phone</label>
+              <input
+                id="clientPhone"
+                name="clientPhone"
+                type="tel"
+                placeholder="(555) 123-4567"
+                inputmode="numeric"
+                autocomplete="tel-national"
+                maxlength="14"
+                pattern="\([0-9]{3}\) [0-9]{3}-[0-9]{4}"
+                title="Enter a full phone number in the format (555) 123-4567."
+                required
+              />
+            </div>
+
+            <button class="btn gold booking-submit" type="submit">Confirm Booking</button>
+            <p id="bookingStatus" class="booking-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="booking-actions">
+            <button id="stepBackBtn" class="btn dark" type="button">Back</button>
+            <button id="stepNextBtn" class="btn gold" type="button">Next</button>
+          </div>
+        </div>
+
+        <aside class="booking-hours">
+          <h2>Hours of Operation</h2>
+          <ul>
+            <li><strong>Mon - Thu:</strong> 9:00 AM - 7:00 PM</li>
+            <li><strong>Friday:</strong> 9:00 AM - 8:00 PM</li>
+            <li><strong>Saturday:</strong> 8:00 AM - 6:00 PM</li>
+            <li><strong>Sunday:</strong> 10:00 AM - 4:00 PM</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Fade Nation. All rights reserved.</p>
+      <p>Where Style Meets Precision</p>
+    </div>
+  </footer>
+
+  <script src="./booking.js"></script>
+</body>
+</html>
